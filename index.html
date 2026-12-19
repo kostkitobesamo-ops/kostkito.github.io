@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kost Kito Besamo — Hunian Kosan Modern di Kandang Limun, Kota Bengkulu</title>
+  <meta name="description" content="Kost Kito Besamo di Gang Cendrawasi, Kandang Limun, Kota Bengkulu. Kosan 30 pintu modern dengan dapur bersama bersih, WiFi Fiber 150 Mbps, CCTV 24 jam, dan booking langsung ke Grup WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf9f5;
+      --bg-alt: #f2efe9;
+      --surface: #ffffff;
+      --text: #18222f;
+      --text-muted: #5b6778;
+      --primary: #0f514e;
+      --primary-hover: #0b3f3d;
+      --primary-soft: #e6f2f1;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-soft: #fef3c7;
+      --success: #15803d;
+      --success-soft: #dcfce7;
+      --border: #e5e2da;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 8px rgba(24, 34, 47, 0.05);
+      --shadow-md: 0 10px 30px rgba(24, 34, 47, 0.08);
+      --shadow-lg: 0 20px 50px rgba(24, 34, 47, 0.14);
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--font-sans); color: var(--text); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4, h5 { font-family: var(--font-display); margin: 0 0 0.5rem; line-height: 1.2; letter-spacing: -0.02em; }
+    p { margin: 0 0 1rem; }
+    .container { width: min(1200px, 92%); margin: 0 auto; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; border: 1px solid transparent; border-radius: var(--radius-sm); font-family: var(--font-sans); font-weight: 600; cursor: pointer; transition: all 0.2s ease; padding: 0.65rem 1.15rem; font-size: 0.94rem; }
+    .btn-sm { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+    .btn-lg { padding: 0.85rem 1.5rem; font-size: 1rem; }
+    .btn-block { width: 100%; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover { background: var(--accent-hover); }
+    .btn-wa { background: #16a34a; color: #fff; }
+    .btn-wa:hover { background: #15803d; transform: translateY(-1px); }
+    .btn-outline { background: transparent; border-color: var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+    .btn-ghost { background: transparent; color: var(--text-muted); }
+    .btn-ghost:hover { color: var(--primary); background: rgba(15, 81, 78, 0.06); }
+
+    .navbar { position: sticky; top: 0; z-index: 40; background: rgba(250, 249, 245, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
+    .brand { display: inline-flex; align-items: center; gap: 0.7rem; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 12px; background: var(--primary); color: #fff; font-family: var(--font-display); font-weight: 800; display: grid; place-items: center; font-size: 0.92rem; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-text strong { font-family: var(--font-display); font-size: 1.08rem; }
+    .brand-text small { color: var(--text-muted); font-size: 0.74rem; }
+    .nav-links { display: flex; align-items: center; gap: 1.4rem; }
+    .nav-links a { font-size: 0.92rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-actions { display: flex; align-items: center; gap: 0.5rem; }
+    .nav-toggle { display: none; flex-direction: column; gap: 5px; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px; cursor: pointer; }
+    .nav-toggle span { width: 20px; height: 2px; background: var(--text); display: block; }
+
+    .hero { padding: 3.5rem 0 4.5rem; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center; }
+    .hero-pill { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--primary-soft); color: var(--primary); padding: 0.4rem 0.9rem; border-radius: 999px; font-size: 0.84rem; font-weight: 600; margin-bottom: 1.25rem; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 4px rgba(21, 128, 61, 0.2); }
+    .hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.35rem); font-weight: 800; margin-bottom: 1rem; }
+    .text-accent { color: var(--primary); }
+    .hero-desc { font-size: 1.05rem; color: var(--text-muted); max-width: 560px; margin-bottom: 1.8rem; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 2.2rem; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+    .stat-item strong { display: block; font-family: var(--font-display); font-size: 1.35rem; color: var(--primary); }
+    .stat-item span { font-size: 0.82rem; color: var(--text-muted); }
+    .hero-image-card { position: relative; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border); }
+    .hero-image-card img { width: 100%; height: 460px; object-fit: cover; }
+    .hero-floating-card { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(10px); border-radius: var(--radius-md); padding: 0.9rem 1.1rem; box-shadow: var(--shadow-md); }
+    .floating-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-hover); background: var(--accent-soft); padding: 0.2rem 0.55rem; border-radius: 6px; margin-bottom: 0.4rem; }
+    .floating-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .floating-row small { display: block; color: var(--text-muted); font-size: 0.8rem; }
+
+    .section { padding: 4.5rem 0; }
+    .section-alt { background: var(--bg-alt); }
+    .section-header { max-width: 680px; margin-bottom: 2.5rem; }
+    .section-header.row-header { max-width: none; display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+    .section-kicker { display: inline-block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-hover); margin-bottom: 0.45rem; }
+    .section-header h2 { font-size: clamp(1.7rem, 2.8vw, 2.3rem); }
+    .section-header p { color: var(--text-muted); margin-bottom: 0; }
+
+    .features-grid, .gallery-grid, .rooms-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+    .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: var(--shadow-sm); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .feature-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .feature-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--primary-soft); display: grid; place-items: center; font-size: 1.35rem; margin-bottom: 1rem; }
+    .feature-card h3 { font-size: 1.12rem; }
+    .feature-card p { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 0; }
+
+    .gallery-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .gallery-card img { width: 100%; height: 220px; object-fit: cover; transition: transform 0.35s ease; }
+    .gallery-card:hover img { transform: scale(1.04); }
+    .gallery-caption { padding: 1rem 1.15rem; }
+    .gallery-caption h4 { font-size: 1rem; margin-bottom: 0.25rem; }
+    .gallery-caption p { font-size: 0.85rem; color: var(--text-muted); margin: 0; }
+
+    .filter-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .filter-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text-muted); padding: 0.48rem 0.95rem; border-radius: 999px; font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .filter-btn.active, .filter-btn:hover { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .select-control { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 0.48rem 0.85rem; border-radius: 999px; font-family: var(--font-sans); font-size: 0.86rem; }
+
+    .room-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; }
+    .room-media { position: relative; height: 220px; overflow: hidden; }
+    .room-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+    .room-card:hover .room-media img { transform: scale(1.04); }
+    .room-tag { position: absolute; top: 0.85rem; left: 0.85rem; background: rgba(24, 34, 47, 0.82); color: #fff; font-size: 0.76rem; font-weight: 600; padding: 0.3rem 0.65rem; border-radius: 999px; }
+    .room-avail { position: absolute; top: 0.85rem; right: 0.85rem; font-size: 0.76rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 999px; background: var(--success-soft); color: var(--success); }
+    .room-body { padding: 1.35rem; display: flex; flex-direction: column; flex: 1; }
+    .room-meta { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.45rem; }
+    .room-specs { list-style: none; padding: 0; margin: 0.75rem 0 1.25rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem; font-size: 0.84rem; color: var(--text-muted); }
+    .room-footer { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .room-price strong { display: block; font-family: var(--font-display); font-size: 1.2rem; color: var(--primary); }
+    .room-price small { font-size: 0.78rem; color: var(--text-muted); }
+
+    .cta-banner { background: var(--primary); color: #fff; border-radius: var(--radius-lg); padding: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; box-shadow: var(--shadow-md); }
+    .cta-banner p { margin: 0; color: rgba(255, 255, 255, 0.88); max-width: 600px; }
+
+    .two-col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
+    .muted-text { color: var(--text-muted); }
+    .location-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; margin: 1.25rem 0; }
+    .loc-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1rem; }
+    .loc-item strong { display: block; font-family: var(--font-display); color: var(--primary); font-size: 1.15rem; }
+    .loc-item span { font-size: 0.84rem; color: var(--text-muted); }
+    .map-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .map-frame { width: 100%; height: 260px; border: 0; display: block; }
+    .map-card-footer { padding: 1rem 1.2rem; background: var(--primary-soft); }
+    .map-pin { font-weight: 700; color: var(--primary); margin-bottom: 0.25rem; }
+    .map-card-footer p { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 0.75rem; }
+    .map-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+    .faq-list { display: flex; flex-direction: column; gap: 0.7rem; margin-top: 1rem; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+    .faq-q { width: 100%; background: transparent; border: none; padding: 0.95rem 1.1rem; text-align: left; font-family: var(--font-sans); font-weight: 600; font-size: 0.94rem; color: var(--text); display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+    .faq-a { padding: 0 1.1rem 1rem; font-size: 0.88rem; color: var(--text-muted); }
+
+    .footer { background: #131c26; color: #cbd5e1; padding: 3.5rem 0 1.5rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+    .footer-brand strong { color: #fff; }
+    .footer-desc { margin-top: 0.85rem; font-size: 0.88rem; color: #94a3b8; }
+    .footer h5 { color: #fff; margin-bottom: 0.8rem; font-size: 0.95rem; }
+    .footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.86rem; }
+    .footer-bottom { padding-top: 1.25rem; font-size: 0.82rem; color: #94a3b8; text-align: center; }
+
+    .modal-backdrop { position: fixed; inset: 0; z-index: 60; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(4px); display: grid; place-items: center; padding: 1rem; }
+    .modal-backdrop[hidden] { display: none; }
+    .modal-dialog { width: min(640px, 100%); max-height: 90vh; overflow-y: auto; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-lg); }
+    .modal-dialog.modal-sm { width: min(440px, 100%); }
+    .modal-header { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 1.35rem; border-bottom: 1px solid var(--border); }
+    .modal-header h3 { margin: 0; font-size: 1.15rem; }
+    .modal-close { border: none; background: transparent; font-size: 1.6rem; line-height: 1; color: var(--text-muted); cursor: pointer; }
+    .modal-body { padding: 1.35rem; }
+    .form-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }
+    .form-group label { font-size: 0.84rem; font-weight: 600; }
+    input, select, textarea { width: 100%; padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: 9px; font-family: var(--font-sans); font-size: 0.9rem; background: var(--surface); color: var(--text); }
+    input:focus, select:focus, textarea:focus { outline: 2px solid rgba(15, 81, 78, 0.25); border-color: var(--primary); }
+    .cost-breakdown { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; margin: 0.5rem 0 1rem; }
+    .bill-row { display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.35rem; }
+    .bill-row.bill-total { padding-top: 0.6rem; margin-top: 0.4rem; margin-bottom: 0; border-top: 1px dashed var(--border); color: var(--text); font-weight: 700; font-size: 1rem; }
+    .modal-footer { display: flex; justify-content: flex-end; gap: 0.65rem; }
+
+    .wa-float { position: fixed; bottom: 1.25rem; right: 1.25rem; z-index: 50; background: #16a34a; color: #fff; padding: 0.75rem 1.2rem; border-radius: 999px; font-weight: 700; font-size: 0.9rem; box-shadow: var(--shadow-lg); display: inline-flex; align-items: center; gap: 0.5rem; transition: transform 0.2s ease, background 0.2s ease; }
+    .wa-float:hover { background: #15803d; transform: translateY(-2px); }
+
+    .toast-container { position: fixed; bottom: 4.5rem; right: 1.25rem; z-index: 80; display: flex; flex-direction: column; gap: 0.6rem; }
+    .toast { background: #18222f; color: #fff; padding: 0.8rem 1.1rem; border-radius: 10px; font-size: 0.88rem; box-shadow: var(--shadow-md); }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .two-col-grid { grid-template-columns: 1fr; }
+      .features-grid, .rooms-grid, .gallery-grid, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 768px) {
+      .nav-links { position: absolute; top: 72px; left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--border); flex-direction: column; padding: 1rem; gap: 0.85rem; display: none; }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: flex; }
+      #btn-open-survey { display: none; }
+      .features-grid, .rooms-grid, .gallery-grid, .form-grid-2, .footer-grid { grid-template-columns: 1fr; }
+      .cta-banner { padding: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <a href="#" class="wa-float" id="btn-wa-float" aria-label="Masuk Grup WhatsApp Pengelola">
+    <span>💬</span> Grup WhatsApp
+  </a>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark" aria-hidden="true">KKB</span>
+        <span class="brand-text">
+          <strong>Kost Kito Besamo</strong>
+          <small>30 Pintu • Kandang Limun</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#kamar">Tipe Kamar</a>
+        <a href="#galeri">Dapur &amp; Kamar</a>
+        <a href="#lokasi">Lokasi &amp; FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-open-survey">Jadwal Survei</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-open-booking">Booking via WA</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse-dot"></span>
+            <span>30 Pintu Kamar • Kandang Limun, Kota Bengkulu</span>
+          </div>
+          <h1>Hunian Kosan Nyaman di Bengkulu, <span class="text-accent">Dekat Kampus UNIB.</span></h1>
+          <p class="hero-desc">
+            Selamat datang di <strong>Kost Kito Besamo</strong> (Gang Cendrawasi, Kandang Limun). Kosan 30 pintu yang bersih, aman, dilengkapi dapur bersama lengkap, WiFi Fiber 150 Mbps, dan CCTV 24 jam. Cek estimasi biaya lalu kirim ringkasan pesanan ke Grup WhatsApp pengelola.
+          </p>
+          <div class="hero-cta">
+            <a href="#kamar" class="btn btn-primary btn-lg">Lihat Tipe Kamar</a>
+            <button type="button" class="btn btn-wa btn-lg" id="btn-hero-wa">Gabung Grup WA</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item"><strong>30 Pintu</strong><span>Reguler, Eksklusif &amp; VIP</span></div>
+            <div class="stat-item"><strong>150 Mbps</strong><span>WiFi Fiber Dedicated</span></div>
+            <div class="stat-item"><strong>3 Menit</strong><span>Ke Kampus UNIB</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80" alt="Kamar Eksklusif Kost Kito Besamo Bengkulu" />
+            <div class="hero-floating-card">
+              <div class="floating-badge">Kandang Limun • Bengkulu</div>
+              <div class="floating-row">
+                <div>
+                  <small>Harga Sewa Mulai Dari</small>
+                  <strong>Rp 1.450.000 / bulan</strong>
+                </div>
+                <button type="button" class="btn btn-accent btn-sm" data-book-room="reguler">Cek &amp; Pesan</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="fasilitas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Fasilitas Lengkap</span>
+          <h2>Kenapa Memilih Kost Kito Besamo?</h2>
+          <p>Dirancang khusus untuk kenyamanan mahasiswa dan pekerja di Kota Bengkulu dengan lingkungan yang tenang, bersih, dan aman.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card"><div class="feature-icon">📶</div><h3>WiFi Fiber 150 Mbps</h3><p>Koneksi internet cepat dan stabil di seluruh area kamar untuk kuliah online dan bekerja.</p></article>
+          <article class="feature-card"><div class="feature-icon">🍳</div><h3>Dapur Bersama Bersih</h3><p>Dilengkapi kompor gas, wastafel, rak piring, dan area makan yang dirawat rutin.</p></article>
+          <article class="feature-card"><div class="feature-icon">🔒</div><h3>Keamanan CCTV 24 Jam</h3><p>Area gerbang, koridor, dan parkiran dipantau CCTV 24 jam penuh demi keamanan penghuni.</p></article>
+          <article class="feature-card"><div class="feature-icon">💧</div><h3>Air Bersih &amp; Listrik All-In</h3><p>Tidak perlu pusing biaya tambahan air dan fasilitas umum setiap bulannya.</p></article>
+          <article class="feature-card"><div class="feature-icon">🛵</div><h3>Parkir Motor &amp; Mobil</h3><p>Area parkir luas dan aman untuk penghuni yang membawa kendaraan pribadi.</p></article>
+          <article class="feature-card"><div class="feature-icon">💬</div><h3>Koordinasi Grup WA</h3><p>Pemesanan kamar, jadwal survei, dan info unit kosong terhubung ke Grup WhatsApp.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kamar">
+      <div class="container">
+        <div class="section-header row-header">
+          <div>
+            <span class="section-kicker">Pilihan Hunian (30 Pintu)</span>
+            <h2>Tipe Kamar &amp; Estimasi Harga</h2>
+            <p>Terdiri dari 10 pintu Reguler (A-101–A-110), 10 pintu Eksklusif (B-201–B-210), dan 10 pintu VIP Suite (C-301–C-310).</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter tipe kamar">
+            <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="reguler">Reguler</button>
+            <button type="button" class="filter-btn" data-filter="eksklusif">Eksklusif</button>
+            <button type="button" class="filter-btn" data-filter="vip">VIP Suite</button>
+            <select id="sort-rooms" class="select-control" aria-label="Urutkan kamar">
+              <option value="default">Urutan Rekomendasi</option>
+              <option value="price-asc">Harga Terendah</option>
+              <option value="price-desc">Harga Tertinggi</option>
+            </select>
+          </div>
+        </div>
+        <div class="rooms-grid" id="rooms-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="galeri">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Suasana Kosan</span>
+          <h2>Galeri Kamar &amp; Dapur Bersama</h2>
+          <p>Gambaran ruangan kamar yang rapi, nyaman, serta fasilitas dapur bersama untuk memasak harian di Kost Kito Besamo.</p>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Dapur Bersama Kost Kito Besamo" loading="lazy" />
+            <div class="gallery-caption"><h4>Dapur Bersama Bersih</h4><p>Dilengkapi kompor, wastafel, rak piring, dan area persiapan masak yang rapi.</p></div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80" alt="Area Masak dan Kulkas Bersama" loading="lazy" />
+            <div class="gallery-caption"><h4>Area Masak &amp; Penyimpanan</h4><p>Meja dapur luas dengan pencahayaan terang dan sirkulasi udara yang baik.</p></div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80" alt="Interior Kamar Minimalis Kosan Indonesia" loading="lazy" />
+            <div class="gallery-caption"><h4>Interior Kamar Minimalis</h4><p>Tata ruang lega bergaya kosan modern Indonesia dengan pencahayaan alami.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Siap Survei atau Booking Kamar Sekarang?</h2>
+            <p>Hitung simulasi biaya sewa bulanan hingga tahunan (diskon s/d 15%) lalu kirim ringkasannya ke Grup WhatsApp pengelola.</p>
+          </div>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-accent btn-lg" id="btn-banner-survey">Jadwalkan Survei</button>
+            <button type="button" class="btn btn-wa btn-lg" id="btn-banner-booking">Simulasi &amp; Booking WA</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="lokasi">
+      <div class="container two-col-grid">
+        <div>
+          <span class="section-kicker">Lokasi Strategis</span>
+          <h2>Dekat Kampus UNIB &amp; Fasilitas Umum Bengkulu</h2>
+          <p class="muted-text">Gang Cendrawasi, Kel. Kandang Limun, Kec. Muara Bangka Hulu, Kota Bengkulu (Lingkungan tenang, aman, bebas banjir).</p>
+          <div class="location-cards">
+            <div class="loc-item"><strong>3 Menit</strong><span>Universitas Bengkulu (UNIB)</span></div>
+            <div class="loc-item"><strong>2 Menit</strong><span>Minimarket, Warung Makan &amp; Laundry</span></div>
+            <div class="loc-item"><strong>5 Menit</strong><span>Apotek, ATM Center &amp; Kafe</span></div>
+            <div class="loc-item"><strong>10 Menit</strong><span>Pusat Kota Bengkulu &amp; RSUD</span></div>
+          </div>
+          <div class="map-card">
+            <iframe class="map-frame" title="Peta Lokasi Kost Kito Besamo Kandang Limun Kota Bengkulu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Gang%20Cendrawasi%20Kandang%20Limun%20Kota%20Bengkulu&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+            <div class="map-card-footer">
+              <div class="map-pin">📍 Kost Kito Besamo — Gang Cendrawasi, Kandang Limun, Kota Bengkulu</div>
+              <p>Klik tombol di bawah untuk membuka navigasi langsung di aplikasi Google Maps atau menjadwalkan survei lokasi.</p>
+              <div class="map-actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=Gang+Cendrawasi+Kandang+Limun+Kota+Bengkulu" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Buka di Google Maps</a>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-survey-from-map">Jadwalkan Survei</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <span class="section-kicker">Pertanyaan Umum</span>
+          <h2>FAQ Kost Kito Besamo</h2>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">KKB</span>
+          <span class="brand-text"><strong>Kost Kito Besamo</strong><small>30 Pintu • Kandang Limun</small></span>
+        </div>
+        <p class="footer-desc">Hunian kosan 30 pintu yang bersih, nyaman, dan strategis di Gang Cendrawasi, Kandang Limun, Kota Bengkulu.</p>
+      </div>
+      <div><h5>Navigasi</h5><ul><li><a href="#beranda">Beranda</a></li><li><a href="#fasilitas">Fasilitas</a></li><li><a href="#kamar">Tipe Kamar</a></li><li><a href="#galeri">Dapur &amp; Kamar</a></li></ul></div>
+      <div><h5>Layanan</h5><ul><li>Sewa Bulanan &amp; Tahunan</li><li>Dapur Bersama Bersih</li><li>WiFi Fiber 150 Mbps</li><li>Survei Lokasi Gratis</li><li><a href="admin.html">Login Administrator</a></li></ul></div>
+      <div><h5>Kontak Pengelola</h5><ul><li>Gang Cendrawasi, Kandang Limun</li><li id="footer-wa-text">Grup WA: Belum diatur</li><li>Email: halo@kostkitobesamo.id</li><li>Jam Survei: 08.00 – 20.00 WIB</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Kost Kito Besamo — Kandang Limun, Kota Bengkulu. Seluruh hak cipta dilindungi.</p></div>
+  </footer>
+
+  <!-- Modal Booking & Simulasi Biaya -->
+  <div class="modal-backdrop" id="booking-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+      <div class="modal-header">
+        <h3 id="booking-modal-title">Simulasi Biaya &amp; Booking ke Grup WA</h3>
+        <button type="button" class="modal-close" data-close-modal="booking-modal" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="booking-form" class="modal-body">
+        <div class="form-grid-2">
+          <div class="form-group"><label for="book-room-type">Pilih Tipe Kamar</label><select id="book-room-type" required></select></div>
+          <div class="form-group">
+            <label for="book-duration">Durasi Sewa</label>
+            <select id="book-duration" required>
+              <option value="1">1 Bulan (Harga Normal)</option>
+              <option value="3">3 Bulan (Diskon 5%)</option>
+              <option value="6">6 Bulan (Diskon 10%)</option>
+              <option value="12">12 Bulan (Diskon 15%)</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="book-checkin">Rencana Tanggal Masuk</label><input type="date" id="book-checkin" required /></div>
+          <div class="form-group"><label for="book-name">Nama Lengkap</label><input type="text" id="book-name" placeholder="Nama calon penghuni" required /></div>
+          <div class="form-group"><label for="book-phone">Nomor WhatsApp Anda</label><input type="tel" id="book-phone" placeholder="0812xxxxxxxx" required /></div>
+          <div class="form-group">
+            <label for="book-addon">Paket Tambahan</label>
+            <select id="book-addon">
+              <option value="0">Tanpa Paket Tambahan</option>
+              <option value="75000">Laundry Unlimited 15kg (+Rp 75.000/bln)</option>
+              <option value="120000">Parkir Mobil Dedicated (+Rp 120.000/bln)</option>
+            </select>
+          </div>
+        </div>
+        <div class="cost-breakdown" id="cost-breakdown"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost" data-close-modal="booking-modal">Batal</button>
+          <button type="submit" class="btn btn-wa">💬 Salin Pesan &amp; Buka Grup WA</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Jadwal Survei -->
+  <div class="modal-backdrop" id="survey-modal" hidden>
+    <div class="modal-dialog modal-sm" role="dialog" aria-modal="true" aria-labelledby="survey-modal-title">
+      <div class="modal-header">
+        <h3 id="survey-modal-title">Jadwalkan Survei Lokasi</h3>
+        <button type="button" class="modal-close" data-close-modal="survey-modal" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="survey-form" class="modal-body">
+        <div class="form-group"><label for="survey-name">Nama Lengkap</label><input type="text" id="survey-name" placeholder="Nama Anda" required /></div>
+        <div class="form-group"><label for="survey-phone">Nomor WhatsApp</label><input type="tel" id="survey-phone" placeholder="0812xxxxxxxx" required /></div>
+        <div class="form-group"><label for="survey-date">Tanggal &amp; Jam Survei</label><input type="datetime-local" id="survey-date" required /></div>
+        <div class="form-group">
+          <label for="survey-room">Tipe Kamar Diminati</label>
+          <select id="survey-room">
+            <option value="Reguler">Kamar Reguler</option>
+            <option value="Eksklusif">Kamar Eksklusif</option>
+            <option value="VIP Suite">VIP Studio Suite</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-wa btn-block">💬 Salin Jadwal &amp; Buka Grup WA</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const KKB_API_URL = 'https://script.google.com/macros/s/AKfycbxOFUCEpL3hjjY113uxJt0LLAuIZVPPn3V9O0R6wj_Hot7AId0586EcEijG0pazhjHr3Q/exec';
+      const WA_GROUP_INVITE_URL = 'https://chat.whatsapp.com/DLiDcXDbyjr0FeMTTKSOa7?s=cl&p=a&iam=2';
+      const KOS_NAME = 'Kost Kito Besamo';
+
+      const ROOMS = [
+        {
+          id: 'reguler',
+          name: 'Kamar Reguler Smart',
+          category: 'reguler',
+          categoryLabel: 'Reguler (10 Pintu)',
+          unitsLabel: 'A-101 s/d A-110',
+          size: '3 x 3.5 m',
+          price: 1450000,
+          deposit: 500000,
+          image: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80',
+          specs: ['Single Bed Premium', 'AC & WiFi 150 Mbps', 'Meja Belajar & Lemari', 'Akses Dapur Bersama']
+        },
+        {
+          id: 'eksklusif',
+          name: 'Kamar Eksklusif Co-Living',
+          category: 'eksklusif',
+          categoryLabel: 'Eksklusif (10 Pintu)',
+          unitsLabel: 'B-201 s/d B-210',
+          size: '3.5 x 4.5 m',
+          price: 2150000,
+          deposit: 750000,
+          image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80',
+          specs: ['Queen Bed & Sprei', 'Kamar Mandi Dalam', 'Water Heater & AC', 'WiFi 150 Mbps & Dapur']
+        },
+        {
+          id: 'vip',
+          name: 'VIP Studio Suite',
+          category: 'vip',
+          categoryLabel: 'VIP Suite (10 Pintu)',
+          unitsLabel: 'C-301 s/d C-310',
+          size: '4.5 x 6 m',
+          price: 3250000,
+          deposit: 1000000,
+          image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80',
+          specs: ['Queen Bed + Sofa', 'Smart TV 43" & Mini Kitchen', 'Kulkas Pribadi & Balkon', 'Free Laundry 10kg/bln']
+        }
+      ];
+
+      const FAQS = [
+        { q: 'Apakah harga sewa sudah termasuk listrik, air, dan WiFi?', a: 'Ya, semua tipe kamar sudah termasuk WiFi Fiber 150 Mbps, air bersih, dan keamanan CCTV 24 jam. Listrik kamar menggunakan paket all-in dengan batas pemakaian wajar.' },
+        { q: 'Bagaimana cara cek kamar yang masih kosong?', a: 'Silakan klik tombol "Gabung Grup WA" atau "Booking via WA" untuk menyalin format pesanan lalu masuk ke Grup WhatsApp pengelola.' },
+        { q: 'Apakah tersedia dapur bersama untuk memasak?', a: 'Ya, Kost Kito Besamo menyediakan dapur bersama lengkap dengan kompor gas, wastafel, rak piring, dan area makan yang bersih untuk seluruh penghuni.' },
+        { q: 'Di mana tepatnya lokasi Kost Kito Besamo?', a: 'Lokasi kami di Gang Cendrawasi, Kelurahan Kandang Limun, Kecamatan Muara Bangka Hulu, Kota Bengkulu — hanya sekitar 3 menit dari Universitas Bengkulu (UNIB).' },
+        { q: 'Apakah bisa bayar sewa per bulan?', a: 'Bisa. Anda dapat memilih sewa 1, 3, 6, atau 12 bulan (dengan diskon hingga 15% untuk sewa jangka panjang).' }
+      ];
+
+      let currentFilter = 'all';
+      let currentSort = 'default';
+      let liveRoomsData = null;
+
+      const rupiah = (n) => 'Rp ' + Number(n || 0).toLocaleString('id-ID');
+      const escapeHtml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+      function showToast(msg) {
+        const c = document.getElementById('toast-container');
+        if (!c) return;
+        const t = document.createElement('div');
+        t.className = 'toast';
+        t.textContent = msg;
+        c.appendChild(t);
+        setTimeout(() => t.remove(), 4200);
+      }
+
+      async function openWhatsAppGroup(message) {
+        const target = WA_GROUP_INVITE_URL.trim();
+        let copied = false;
+        if (message && navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(message);
+            copied = true;
+          } catch {
+            copied = false;
+          }
+        }
+        if (!target || !target.startsWith('https://chat.whatsapp.com/')) {
+          showToast(copied ? 'Pesan disalin. Isi WA_GROUP_INVITE_URL dulu.' : 'Isi WA_GROUP_INVITE_URL dengan link grup WA.');
+          return;
+        }
+        window.open(target, '_blank', 'noopener');
+        showToast(copied ? 'Pesan disalin ke clipboard. Tempel di Grup WA.' : 'Membuka Grup WhatsApp...');
+      }
+
+      function syncFooterGroupText() {
+        const el = document.getElementById('footer-wa-text');
+        if (!el) return;
+        const target = WA_GROUP_INVITE_URL.trim();
+        el.textContent = target.startsWith('https://chat.whatsapp.com/')
+          ? 'Grup WA: Aktif (via tombol booking)'
+          : 'Grup WA: Atur WA_GROUP_INVITE_URL';
+      }
+
+      const openModal = (id) => { const el = document.getElementById(id); if (el) el.hidden = false; };
+      const closeModal = (id) => { const el = document.getElementById(id); if (el) el.hidden = true; };
+
+      async function fetchRoomsFromSheet() {
+        try {
+          const res = await fetch(`${KKB_API_URL}?t=${Date.now()}`, { cache: 'no-store' });
+          const data = await res.json();
+          if (data && data.ok && Array.isArray(data.rooms)) {
+            liveRoomsData = data.rooms;
+            localStorage.setItem('kkb_rooms_v1', JSON.stringify(data.rooms));
+            renderRooms();
+          }
+        } catch (err) {
+          console.warn('Gagal mengambil data kamar dari Google Sheets, menggunakan fallback lokal:', err);
+        }
+      }
+
+      async function submitBookingToSheet(bookingObj) {
+        const res = await fetch(KKB_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            action: 'addBooking',
+            booking: bookingObj
+          })
+        });
+        const data = await res.json();
+        if (!data || !data.ok) {
+          throw new Error((data && data.error) || 'Gagal menyimpan booking ke Google Sheets');
+        }
+        return data;
+      }
+
+      function getAvailableCount(roomTypeId) {
+        const typeName = ({ reguler: 'Reguler', eksklusif: 'Eksklusif', vip: 'VIP Suite' })[roomTypeId];
+        let units = liveRoomsData;
+        if (!Array.isArray(units)) {
+          try {
+            units = JSON.parse(localStorage.getItem('kkb_rooms_v1') || 'null');
+          } catch (err) {
+            units = null;
+          }
+        }
+        if (Array.isArray(units)) {
+          return units.filter(u => String(u.type || '').toLowerCase() === typeName.toLowerCase() && String(u.status || '').toLowerCase() === 'available').length;
+        }
+        return 10;
+      }
+
+      function renderRooms() {
+        let list = [...ROOMS];
+        if (currentFilter !== 'all') list = list.filter((r) => r.category === currentFilter);
+        if (currentSort === 'price-asc') list.sort((a, b) => a.price - b.price);
+        if (currentSort === 'price-desc') list.sort((a, b) => b.price - a.price);
+
+        document.getElementById('rooms-grid').innerHTML = list.map((r) => `
+          <article class="room-card">
+            <div class="room-media">
+              <img src="${escapeHtml(r.image)}" alt="${escapeHtml(r.name)}" loading="lazy" />
+              <span class="room-tag">${escapeHtml(r.categoryLabel)} • ${escapeHtml(r.size)}</span>
+              <span class="room-avail">${getAvailableCount(r.id)} unit tersedia</span>
+            </div>
+            <div class="room-body">
+              <div class="room-meta">Unit ${escapeHtml(r.unitsLabel)} • Deposit ${rupiah(r.deposit)}</div>
+              <h3>${escapeHtml(r.name)}</h3>
+              <ul class="room-specs">${r.specs.map((s) => `<li>✓ ${escapeHtml(s)}</li>`).join('')}</ul>
+              <div class="room-footer">
+                <div class="room-price"><strong>${rupiah(r.price)}</strong><small>per bulan (all-in)</small></div>
+                <button type="button" class="btn btn-primary btn-sm" data-book-room="${escapeHtml(r.id)}">Booking WA</button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      function renderFaqs() {
+        document.getElementById('faq-list').innerHTML = FAQS.map((f, i) => `
+          <div class="faq-item">
+            <button type="button" class="faq-q" data-faq-index="${i}" aria-expanded="${i === 0}">
+              <span>${escapeHtml(f.q)}</span>
+              <span>${i === 0 ? '−' : '+'}</span>
+            </button>
+            <div class="faq-a" ${i === 0 ? '' : 'hidden'}>${escapeHtml(f.a)}</div>
+          </div>
+        `).join('');
+      }
+
+      function populateBookingSelect(preId) {
+        const sel = document.getElementById('book-room-type');
+        sel.innerHTML = ROOMS.map((r) => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.name)} — ${rupiah(r.price)}/bln</option>`).join('');
+        if (preId) sel.value = preId;
+        const ci = document.getElementById('book-checkin');
+        if (!ci.value) ci.value = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+        updateBookingCalculation();
+      }
+
+      function calcTotal() {
+        const room = ROOMS.find((r) => r.id === document.getElementById('book-room-type').value) || ROOMS[0];
+        const m = Number(document.getElementById('book-duration').value || 1);
+        const addon = Number(document.getElementById('book-addon').value || 0);
+        const disc = m === 3 ? 0.05 : m === 6 ? 0.1 : m === 12 ? 0.15 : 0;
+        const sub = room.price * m;
+        const cut = Math.round(sub * disc);
+        const total = sub - cut + addon * m + room.deposit;
+        return { room, m, addon, disc, sub, cut, total };
+      }
+
+      function updateBookingCalculation() {
+        const { room, m, addon, disc, sub, cut, total } = calcTotal();
+        document.getElementById('cost-breakdown').innerHTML = `
+          <div class="bill-row"><span>Sewa ${escapeHtml(room.name)} (${m} bulan)</span><span>${rupiah(sub)}</span></div>
+          ${cut ? `<div class="bill-row"><span>Diskon Durasi (${disc * 100}%)</span><span>-${rupiah(cut)}</span></div>` : ''}
+          ${addon ? `<div class="bill-row"><span>Paket Tambahan (${m} bulan)</span><span>${rupiah(addon * m)}</span></div>` : ''}
+          <div class="bill-row"><span>Deposit Jaminan</span><span>${rupiah(room.deposit)}</span></div>
+          <div class="bill-row bill-total"><span>Estimasi Pembayaran Awal</span><span>${rupiah(total)}</span></div>
+        `;
+      }
+
+      function bindEvents() {
+        const navToggle = document.getElementById('nav-toggle');
+        const navLinks = document.getElementById('nav-links');
+        navToggle.addEventListener('click', () => {
+          const open = navLinks.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(open));
+        });
+        navLinks.addEventListener('click', (e) => { if (e.target.tagName === 'A') navLinks.classList.remove('open'); });
+
+        document.querySelectorAll('.filter-btn').forEach((b) => b.addEventListener('click', () => {
+          document.querySelectorAll('.filter-btn').forEach((x) => x.classList.remove('active'));
+          b.classList.add('active'); currentFilter = b.dataset.filter; renderRooms();
+        }));
+        document.getElementById('sort-rooms').addEventListener('change', (e) => { currentSort = e.target.value; renderRooms(); });
+
+        const openChatGroup = (e) => {
+          e.preventDefault();
+          openWhatsAppGroup(`Halo Admin ${KOS_NAME}, saya ingin bertanya ketersediaan kamar kosong di Kandang Limun, Kota Bengkulu.`);
+        };
+        document.getElementById('btn-wa-float').addEventListener('click', openChatGroup);
+        document.getElementById('btn-hero-wa').addEventListener('click', openChatGroup);
+
+        ['btn-open-booking', 'btn-banner-booking'].forEach((id) => {
+          document.getElementById(id).addEventListener('click', () => { populateBookingSelect('eksklusif'); openModal('booking-modal'); });
+        });
+        ['btn-open-survey', 'btn-banner-survey', 'btn-survey-from-map'].forEach((id) => {
+          document.getElementById(id).addEventListener('click', () => openModal('survey-modal'));
+        });
+
+        ['book-room-type', 'book-duration', 'book-addon'].forEach((id) => {
+          document.getElementById(id).addEventListener('change', updateBookingCalculation);
+        });
+
+        document.getElementById('booking-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const submitBtn = e.target.querySelector('button[type="submit"]');
+          const originalText = submitBtn ? submitBtn.textContent : '';
+          if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Menyimpan booking...'; }
+
+          const name = document.getElementById('book-name').value.trim();
+          const phone = document.getElementById('book-phone').value.trim();
+          const checkin = document.getElementById('book-checkin').value || '-';
+          const addonSel = document.getElementById('book-addon');
+          const addonLabel = addonSel.options[addonSel.selectedIndex].text;
+          const { room, m, total } = calcTotal();
+
+          const bookingId = 'KKB-' + Date.now();
+          const newBooking = {
+            id: bookingId,
+            name,
+            phone,
+            roomId: room.id,
+            roomType: room.categoryLabel.replace(/ \(\d+ Pintu\)$/, ''),
+            duration: m,
+            checkin,
+            addon: addonLabel,
+            total,
+            status: 'pending',
+            unitId: '',
+            createdAt: new Date().toLocaleString('id-ID')
+          };
+
+          const bookingKey = 'kkb_bookings_v1';
+          let savedBookings = [];
+          try {
+            const stored = JSON.parse(localStorage.getItem(bookingKey) || '[]');
+            savedBookings = Array.isArray(stored) ? stored : [];
+          } catch (err) {
+            savedBookings = [];
+          }
+          savedBookings.unshift(newBooking);
+          localStorage.setItem(bookingKey, JSON.stringify(savedBookings));
+
+          try {
+            await submitBookingToSheet(newBooking);
+            showToast('Booking berhasil dikirim ke sistem & tersimpan!');
+          } catch (err) {
+            console.error('Gagal kirim ke Google Sheets:', err);
+            showToast('Booking tersimpan lokal (gagal sinkron ke Sheets).');
+          }
+
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = originalText; }
+
+          const msg = [
+            `*BOOKING KAMAR - ${KOS_NAME.toUpperCase()}*`,
+            `ID Booking: *${bookingId}*`,
+            `Nama: *${name}*`,
+            `No. WA: *${phone}*`,
+            `Tipe Kamar: *${room.name}*`,
+            `Durasi Sewa: *${m} bulan*`,
+            `Rencana Masuk: *${checkin}*`,
+            `Tambahan: ${addonLabel}`,
+            `Estimasi Total Awal: *${rupiah(total)}*`,
+            ``,
+            `Mohon konfirmasi apakah unit masih tersedia. Terima kasih!`
+          ].join('\n');
+
+          closeModal('booking-modal');
+          e.target.reset();
+          await openWhatsAppGroup(msg);
+        });
+
+        document.getElementById('survey-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = document.getElementById('survey-name').value.trim();
+          const phone = document.getElementById('survey-phone').value.trim();
+          const date = document.getElementById('survey-date').value.replace('T', ' ');
+          const room = document.getElementById('survey-room').value;
+
+          const msg = [
+            `*JADWAL SURVEI - ${KOS_NAME.toUpperCase()}*`,
+            `Nama: *${name}*`,
+            `No. WA: *${phone}*`,
+            `Waktu Survei: *${date}*`,
+            `Tipe Kamar Diminati: *${room}*`,
+            ``,
+            `Mohon konfirmasi jadwal survei & share lokasi. Terima kasih!`
+          ].join('\n');
+
+          closeModal('survey-modal');
+          e.target.reset();
+          await openWhatsAppGroup(msg);
+        });
+
+        document.addEventListener('click', (e) => {
+          const b = e.target.closest('[data-book-room]');
+          if (b) { populateBookingSelect(b.dataset.bookRoom); openModal('booking-modal'); }
+          const fq = e.target.closest('[data-faq-index]');
+          if (fq) {
+            const ans = fq.nextElementSibling, exp = fq.getAttribute('aria-expanded') === 'true';
+            fq.setAttribute('aria-expanded', String(!exp));
+            fq.lastElementChild.textContent = exp ? '+' : '−';
+            ans.hidden = exp;
+          }
+          const cl = e.target.closest('[data-close-modal]');
+          if (cl) closeModal(cl.dataset.closeModal);
+        });
+      }
+
+      window.addEventListener('focus', () => {
+        renderRooms();
+        fetchRoomsFromSheet();
+      });
+      window.addEventListener('storage', (event) => {
+        if (event.key === 'kkb_rooms_v1') renderRooms();
+      });
+
+      syncFooterGroupText();
+      renderRooms();
+      renderFaqs();
+      bindEvents();
+      fetchRoomsFromSheet();
+      setInterval(fetchRoomsFromSheet, 30000);
+    })();
+  </script>
+</body>
+</html>
