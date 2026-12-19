@@ -224,7 +224,7 @@
 
       <div class="nav-actions">
         <button type="button" class="btn btn-ghost btn-sm" id="btn-open-survey">Jadwal Survei</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btn-open-booking">Booking Kosan</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-open-booking">Booking via WA</button>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -349,7 +349,7 @@
           </div>
           <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-accent btn-lg" id="btn-banner-survey">Jadwalkan Survei</button>
-            <button type="button" class="btn btn-wa btn-lg" id="btn-banner-booking">Simulasi &amp; Booking Kamar</button>
+            <button type="button" class="btn btn-wa btn-lg" id="btn-banner-booking">Simulasi &amp; Booking WA</button>
           </div>
         </div>
       </div>
@@ -408,7 +408,7 @@
   <div class="modal-backdrop" id="booking-modal" hidden>
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
       <div class="modal-header">
-        <h3 id="booking-modal-title">Simulasi Biaya &amp; Booking Kamar</h3>
+        <h3 id="booking-modal-title">Simulasi Biaya &amp; Booking ke Grup WA</h3>
         <button type="button" class="modal-close" data-close-modal="booking-modal" aria-label="Tutup">&times;</button>
       </div>
       <form id="booking-form" class="modal-body">
@@ -515,7 +515,7 @@
 
       const FAQS = [
         { q: 'Apakah harga sewa sudah termasuk listrik, air, dan WiFi?', a: 'Ya, semua tipe kamar sudah termasuk WiFi Fiber 150 Mbps, air bersih, dan keamanan CCTV 24 jam. Listrik kamar menggunakan paket all-in dengan batas pemakaian wajar.' },
-        { q: 'Bagaimana cara cek kamar yang masih kosong?', a: 'Silakan klik tombol "Gabung Grup WA" atau "Booking Kosan" untuk menyalin format pesanan lalu masuk ke Grup WhatsApp pengelola.' },
+        { q: 'Bagaimana cara cek kamar yang masih kosong?', a: 'Silakan klik tombol "Gabung Grup WA" atau "Booking via WA" untuk menyalin format pesanan lalu masuk ke Grup WhatsApp pengelola.' },
         { q: 'Apakah tersedia dapur bersama untuk memasak?', a: 'Ya, Kost Kito Besamo menyediakan dapur bersama lengkap dengan kompor gas, wastafel, rak piring, dan area makan yang bersih untuk seluruh penghuni.' },
         { q: 'Di mana tepatnya lokasi Kost Kito Besamo?', a: 'Lokasi kami di Gang Cendrawasi, Kelurahan Kandang Limun, Kecamatan Muara Bangka Hulu, Kota Bengkulu — hanya sekitar 3 menit dari Universitas Bengkulu (UNIB).' },
         { q: 'Apakah bisa bayar sewa per bulan?', a: 'Bisa. Anda dapat memilih sewa 1, 3, 6, atau 12 bulan (dengan diskon hingga 15% untuk sewa jangka panjang).' }
@@ -634,7 +634,7 @@
               <ul class="room-specs">${r.specs.map((s) => `<li>✓ ${escapeHtml(s)}</li>`).join('')}</ul>
               <div class="room-footer">
                 <div class="room-price"><strong>${rupiah(r.price)}</strong><small>per bulan (all-in)</small></div>
-                <button type="button" class="btn btn-primary btn-sm" data-book-room="${escapeHtml(r.id)}">Booking Kamar</button>
+                <button type="button" class="btn btn-primary btn-sm" data-book-room="${escapeHtml(r.id)}">Booking WA</button>
               </div>
             </div>
           </article>
